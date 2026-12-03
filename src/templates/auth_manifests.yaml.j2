@@ -1,4 +1,6 @@
-# Source manifests/apps/volumes-web-app/upstream/base/cluster-role**.yaml
+# Source https://github.com/kubeflow/notebooks/blob/v1.11.1/components/crud-web-apps/volumes/manifests/base/service-account.yaml
+# Source https://github.com/kubeflow/notebooks/blob/v1.11.1/components/crud-web-apps/volumes/manifests/base/cluster-role.yaml
+# Source https://github.com/kubeflow/notebooks/blob/v1.11.1/components/crud-web-apps/volumes/manifests/base/cluster-role-binding.yaml
 # These manifest files have been modified to suit the needs of the charm; the app label, metadata name,
 # and namespace fields will be rendered with information from the application and the model.
 apiVersion: v1
@@ -156,4 +158,4 @@ roleRef:
 subjects:
 - kind: ServiceAccount
   name: {{ app_name }}-sa
-  namespace: kubeflow
+  namespace: {{ namespace }}
