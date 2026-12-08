@@ -313,6 +313,7 @@ def test_pebble_services_running(
     )
     assert environment["BACKEND_MODE"] == harness.charm.config.get("backend-mode")
     assert environment["VOLUME_VIEWER_IMAGE"] == harness.charm.config.get("volume-viewer-image")
+    assert environment["METRICS"] == "1"
 
 
 @pytest.mark.parametrize(
