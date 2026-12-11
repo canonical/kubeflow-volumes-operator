@@ -1,4 +1,4 @@
-# Source: manifests/apps/volumes-web-app/upstream/base/viewer-spec.yaml
+# Source https://github.com/kubeflow/notebooks/blob/v1.11.1/components/crud-web-apps/volumes/manifests/base/viewer-spec.yaml
 # Note: the volumes-web-app allows expanding strings using ${VAR_NAME}
 # You may use any environment variable. This lets us e.g. specify images that can be modified using kustomize's image transformer.
 # Additionally, 'PVC_NAME', 'NAME' and 'NAMESPACE' are defined
