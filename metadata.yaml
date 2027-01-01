@@ -16,7 +16,7 @@ resources:
   oci-image:
     type: oci-image
     description: 'Backing OCI image'
-    upstream-source: docker.io/charmedkubeflow/volumes-web-app:1.11.1-77b6fb7-20261201052129
+    upstream-source: docker.io/charmedkubeflow/volumes-web-app:1.11.1-883e713-20270101050157
 requires:
   ingress:
     interface: ingress
